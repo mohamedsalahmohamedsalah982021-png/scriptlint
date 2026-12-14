@@ -1,0 +1,2 @@
+DoScript
+walk,100,100,0

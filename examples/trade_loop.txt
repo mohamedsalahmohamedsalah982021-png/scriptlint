@@ -1,0 +1,23 @@
+// Jangan to Donwhang trade loop, recorded in phBot and tidied by hand.
+profile,Default
+DoBlacksmith
+DoStorage
+DoGroceryTrader
+walk,3535,2072,-106
+walk,3501,2083,-106
+teleport,Jangan,Donwhang
+wait,5000
+walk,3556,1850,-115
+walk,3597,1685,-2
+walk,3611,1649,-14
+walk,3659,1615,-16
+walk,3710,1597,-12
+cast,Job - Caravan Bugle
+begintargettrading
+wait,8000
+walk,3792,1568,-6
+walk,3829,1551,-2
+settletargettrading
+use,returnscroll
+DoStall
+DoScript

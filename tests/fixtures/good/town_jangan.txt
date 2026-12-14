@@ -1,0 +1,15 @@
+// Town loop for Jangan, recorded in phBot and tidied by hand.
+profile,Default
+DoBlacksmith
+DoStorage
+DoGroceryTrader
+walk,3535,2072,-106
+walk,3501,2083,-106
+teleport,Jangan,Donwhang
+wait,5000
+walk,3556,1850,-115
+walk,3597,1685,-2
+cast,Invisible
+use,returnscroll
+DoStall
+DoScript

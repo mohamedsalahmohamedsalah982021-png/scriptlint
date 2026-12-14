@@ -1,0 +1,3 @@
+Walk,6400,800,0
+walkk,6400,800,0
+DoScripts

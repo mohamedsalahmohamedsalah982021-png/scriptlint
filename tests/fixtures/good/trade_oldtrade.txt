@@ -1,0 +1,8 @@
+// Old job trade loop on a vSRO locale.
+oldtrade,spawn
+oldtrade,buy,3
+walk,3535,2072,-106
+walk,3501,2083,-106
+oldtrade,sell
+killhorse
+use,returnscroll

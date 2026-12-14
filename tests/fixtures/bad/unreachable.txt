@@ -1,0 +1,4 @@
+walk,100,100,0
+stop
+walk,120,120,0
+cast,Invisible

@@ -1,0 +1,5 @@
+walk,6400,800
+teleport,Jangan
+wait
+cast,
+DoStall,1

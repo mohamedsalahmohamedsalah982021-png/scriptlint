@@ -1,0 +1,7 @@
+// Party gathering with xControl script commands (needs --plugins xcontrol).
+pinvite,Alpha,Bravo,Charlie
+wait_party,4,90000
+use_scroll,Random Awaken
+chat,party,START
+chat,private,Gado,meet at the gate
+leaveparty

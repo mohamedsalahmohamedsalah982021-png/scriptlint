@@ -1,0 +1,6 @@
+// Mostly notes, one profile switch.
+
+profile
+profile,Default
+walk,0,0,0
+walk,10,10,0

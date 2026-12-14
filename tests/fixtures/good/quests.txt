@@ -1,0 +1,4 @@
+quest,Lost Soldier Chrom,Twisted (Unlimited Repeats)
+quest,Smuggler Chao,Collecting Trade Goods - Wild Ginseng! (Lvl 1-9),safe
+walk,100,100,0
+walk,120,130,0

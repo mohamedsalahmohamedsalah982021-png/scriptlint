@@ -1,0 +1,7 @@
+wait,abc
+mount,horses
+terminate,Horse
+quest,Lost Soldier Chrom,Twisted (Unlimited Repeats),maybe
+oldtrade,jump
+oldtrade,buy,many
+oldtrade,sell,1

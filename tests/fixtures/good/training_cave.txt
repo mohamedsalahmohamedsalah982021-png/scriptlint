@@ -1,0 +1,12 @@
+// Training script: outdoors, then into the cave.
+walk,6400,800,0
+walk,6410,820,0
+wait,1500
+teleport,Jangan,Donwhang
+walk,6500,900,0
+teleport,Donwhang,Jangan
+walk,32775,-23232,-302,-76
+walk,32775,-23200,-300,-76
+cast,Invisible
+mount,fellow
+dismount

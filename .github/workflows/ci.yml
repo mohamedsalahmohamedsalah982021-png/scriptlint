@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.8", "3.10", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e .
+          python -m pip install pytest
+
+      - name: Unit tests (pytest)
+        run: python -m pytest -q
+
+      - name: Unit tests (unittest)
+        run: python -m unittest discover -s tests -q
+
+      - name: The good fixtures must lint clean, even under --strict
+        run: |
+          python -m scriptlint tests/fixtures/good --strict \
+            --plugins xcontrol,xpackettool,xjupiter
+
+      - name: A broken script must fail the run
+        run: |
+          if python -m scriptlint tests/fixtures/bad/arg_counts.txt --strict; then
+            echo "expected a non-zero exit for a broken script"
+            exit 1
+          fi
+
+      - name: The example script must lint clean
+        run: python -m scriptlint examples --strict --plugins xcontrol
+
+      - name: JSON output must be valid JSON
+        run: |
+          python -m scriptlint tests/fixtures/bad --json > /tmp/report.json || true
+          python -c "import json; data = json.load(open('/tmp/report.json')); assert data['summary']['errors'] > 0; print(data['summary'])"

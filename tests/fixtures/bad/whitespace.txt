@@ -1,0 +1,3 @@
+walk, 6400,800,0
+walk ,6410,820,0
+cast, Invisible

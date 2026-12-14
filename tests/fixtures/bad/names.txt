@@ -1,0 +1,3 @@
+teleport,Jangan,Donwhag
+teleport,Ferry Ticket Seller Doji,Ferry Ticket Seller Tayun
+quest,Lost Soldier Chorm,Twisted (Unlimited Repeats)
