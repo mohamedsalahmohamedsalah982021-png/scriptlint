@@ -6,7 +6,9 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # ubuntu-22.04, not ubuntu-latest: setup-python has no 3.8 build for the
+    # newer image, and 3.8 is still in the supported matrix.
+    runs-on: ubuntu-22.04
     strategy:
       fail-fast: false
       matrix:
